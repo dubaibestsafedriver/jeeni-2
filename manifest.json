@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Jeeni 2",
+  "version": "1.4.3",
+  "description": "Jeeni 2: your magical backlink assistant, in the Chrome side panel. Your own Google Sheet is created and kept in sync for you.",
+  "minimum_chrome_version": "114",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "alarms",
+    "notifications",
+    "contextMenus",
+    "identity"
+  ],
+  "host_permissions": [
+    "https://*.ngrok-free.dev/*",
+    "https://*.ngrok-free.app/*",
+    "https://*.ngrok.app/*",
+    "https://*.ngrok.io/*",
+    "https://raw.githubusercontent.com/*",
+    "https://gist.githubusercontent.com/*",
+    "https://*.github.io/*",
+    "https://*.supabase.co/*",
+    "https://sheets.googleapis.com/*",
+    "https://www.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Jeeni 2"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0bQ0+nkOjnqeMBeqyuI/ZVG5Of7JfadmR2FZHhD9It0ZOi0434l3+RoWtAxzo8dGQqvpGH+staTvxnui1vUcyKzwuKSBrrIKJ4S/R+KTQ+tTpLwBrnA806O6p8yGwvNkBhmyyE5xDvq+bXYXcRUaGzqLS97JtvrLl9TcaBynqA8DpspctkLMlR8AtMJEVfi6OqkNQwlNYmD7wTq6YMtwzCyELPyB8HrlAkzo5/U68q36jBufrBYSSUFc4fVRyci3DAhprI6ZVMLe0MYKVGqJieyHpY6/hDZGMbZHAFDuZsFIr2v5W9SRu8mwVNCIlGUwDjz9XBB9z9wLv291FxrPEwIDAQAB",
+  "oauth2": {
+    "client_id": "YOUR_CLIENT_ID.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/drive.file"
+    ]
+  }
+}

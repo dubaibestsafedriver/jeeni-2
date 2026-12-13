@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeeni 2</title>
+<link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+<!-- Shared logo (sparkle on a violet tile) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="jg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c1d95"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+    <symbol id="jlogo" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="12" fill="url(#jg)"/>
+      <path fill="#fff" d="M22 10c1 9 5 13 14 14-9 1-13 5-14 14-1-9-5-13-14-14 9-1 13-5 14-14z"/>
+      <path fill="#fde047" d="M37 6c.4 3 1.6 4.3 4.5 4.5-2.9.2-4.1 1.5-4.5 4.5-.4-3-1.6-4.3-4.5-4.5C35.4 10.3 36.6 9 37 6z"/>
+      <path fill="#fff" fill-opacity=".85" d="M11 35c.3 2 1 2.8 3 3-2 .2-2.7 1-3 3-.3-2-1-2.8-3-3 2-.2 2.7-1 3-3z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Login screen -->
+<main id="loginView" hidden>
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="loginCard">
+    <svg class="logo" aria-hidden="true"><use href="#jlogo"/></svg>
+    <h1 class="wordmark">Jeeni 2</h1>
+    <p class="tagline">Your magical backlink assistant</p>
+    <p class="muted">Log in with the email and secret key the owner gave you.</p>
+    <form id="loginForm" autocomplete="off">
+      <label for="email">Registered client email</label>
+      <input id="email" type="email" autocomplete="off" placeholder="you@example.com" required>
+      <label for="key">Client secret key</label>
+      <input id="key" type="password" autocomplete="off" spellcheck="false" required>
+      <label class="chk"><input id="remember" type="checkbox" checked> Remember me on this browser</label>
+      <button id="loginBtn" class="btn primary" type="submit">Log in</button>
+      <p id="loginMsg" class="msg" role="alert"></p>
+    </form>
+    <a id="waLogin" class="btn ghost" target="_blank" rel="noopener noreferrer">Help on WhatsApp</a>
+  </div>
+</main>
+
+<!-- App -->
+<div id="appView" hidden>
+  <header class="top">
+    <div class="brand">
+      <svg class="miniLogo" aria-hidden="true"><use href="#jlogo"/></svg>
+      <div class="bt">
+        <span class="bname">Jeeni 2</span>
+        <div class="who"><b id="who"></b><span id="planPill" class="pill"></span></div>
+      </div>
+    </div>
+    <span id="conn" class="pill off">Connecting</span>
+    <button id="stopBtn" class="stopBtn" title="Stop all my agents right now">STOP</button>
+    <button id="helpBtn" class="iconBtn" title="Help: contact the owner"></button>
+    <button id="themeBtn" class="iconBtn" title="Dark / light theme"></button>
+  </header>
+  <nav id="nav" class="nav" aria-label="Sections"></nav>
+  <div id="banner" class="banner">Connecting to the agent</div>
+  <main id="main" class="main"></main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="config.js"></script>
+<script src="ui.js"></script>
+<script src="charts.js"></script>
+<script src="notes.js"></script>
+<script src="remote.js"></script>
+<script src="auth.js"></script>
+<script src="api.js"></script>
+<script src="sheet.js"></script>
+<script src="pages.js"></script>
+<script src="sites.js"></script>
+<script src="sidepanel.js"></script>
+</body>
+</html>
